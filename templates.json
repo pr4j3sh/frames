@@ -120,6 +120,13 @@
       "description": "Minimal FastAPI server scaffold.",
       "tech": ["Python", "API", "FastAPI", "Backend", "Server"],
       "source": "https://github.com/pr4j3sh/fastapi/"
+    },
+    {
+      "repo": "hono",
+      "title": "Hono",
+      "description": "Minimal Hono server scaffold.",
+      "tech": ["Typescript", "API", "Hono", "Backend", "Server"],
+      "source": "https://github.com/pr4j3sh/hono/"
     }
   ]
 }
